@@ -1,0 +1,21 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px #e5e7eb solid;
+}
+.header_title {
+  font-size: 24px;
+  font-weight: bold;
+}
+.admin_menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.menu_button {
+  padding: 5px 15px;
+  border-radius: 5px;
+  border: 1px #e5e7eb solid;
+  background-color: transparent;
+}

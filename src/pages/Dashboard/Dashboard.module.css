@@ -1,0 +1,21 @@
+.dashboard {
+  padding: 25px;
+}
+.dashboard_info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dashboard_title {
+  font-size: 30px;
+  font-weight: bold;
+}
+.dashboard_list {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 5px;
+}
+.list_item {
+  list-style-type: disc;
+}
