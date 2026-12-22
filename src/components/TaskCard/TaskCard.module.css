@@ -1,0 +1,30 @@
+.article_item {
+  padding: 25px 60px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 40px;
+  border-radius: 20px;
+  background-color: white;
+
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.06),
+    0 4px 8px rgba(0, 0, 0, 0.06),
+    0 12px 24px rgba(0, 0, 0, 0.08);
+}
+.article_item_icon {
+  width: 48px;
+  height: 48px;
+}
+.article_item_info {
+  display: flex;
+  flex-direction: column;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.item_info_text {
+  font-size: 22px;
+}
+.item_info_quantity {
+  font-size: 36px;
+  font-weight: bold;
+}
